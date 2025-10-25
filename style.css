@@ -1,0 +1,12 @@
+body {
+  background-color: black;
+}
+
+.tubelight {
+  width: 400px;
+  height: 30px;
+  background-color: #ffffcc;
+  margin: 200px auto;
+  border-radius: 10px;
+  box-shadow: 0 0 40px 15px #fff799;
+}
